@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)file:///C:/Users/USER/Downloads/deepseek_html_20260501_1caae6.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Tanganyika: Before &amp; During Colonialism | Interactive Learning</title>
+    <!-- Google Fonts for clean typography -->
+    <link href="./Tanganyika_ Before &amp; During Colonialism _ Interactive Learning_files/css2" rel="stylesheet">
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="./Tanganyika_ Before &amp; During Colonialism _ Interactive Learning_files/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fbf7ed;
+            font-family: 'Inter', sans-serif;
+            color: #2c2a24;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* container */
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem 2rem 4rem;
+        }
+
+        /* header & hero */
+        .hero {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem 1rem 1rem;
+            border-bottom: 3px solid #d4af7a;
+            background: linear-gradient(to bottom, #fff6e8, #fbf7ed);
+            border-radius: 0 0 40px 40px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            letter-spacing: -0.5px;
+            color: #6b3e1f;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero .sub {
+            font-size: 1.2rem;
+            color: #7a5a3a;
+            max-width: 700px;
+            margin: 0.5rem auto 0;
+            font-weight: 400;
+        }
+
+        .intro-card {
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+            padding: 2rem;
+            margin-bottom: 3rem;
+            border-left: 8px solid #c28a48;
+        }
+
+        .intro-card p {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-badge {
+            display: inline-block;
+            background: #e7dbbc;
+            padding: 0.25rem 1rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #5a3a22;
+        }
+
+        /* two-column layout for main eras */
+        .eras-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .era-card {
+            background: #ffffffdd;
+            backdrop-filter: blur(2px);
+            background: white;
+            border-radius: 2rem;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            transition: transform 0.2s ease, box-shadow 0.2s;
+        }
+
+        .era-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 25px 40px rgba(0,0,0,0.12);
+        }
+
+        .era-header {
+            padding: 1.5rem 2rem 0.8rem;
+            border-bottom: 2px solid #f0e2ce;
+        }
+
+        .era-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #4a2a12;
+        }
+
+        .era-header h2 i {
+            color: #b87c4a;
+            font-size: 1.8rem;
+        }
+
+        .era-content {
+            padding: 1.5rem 2rem 2rem;
+        }
+
+        .era-content h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 1.2rem 0 0.5rem;
+            color: #8b5a2e;
+        }
+
+        .era-content h3:first-of-type {
+            margin-top: 0;
+        }
+
+        .era-content p, .era-content ul {
+            margin-bottom: 1rem;
+            color: #2c2a24;
+        }
+
+        .era-content ul {
+            padding-left: 1.5rem;
+        }
+
+        .era-content li {
+            margin: 0.5rem 0;
+        }
+
+        .highlight {
+            background: #fef5e6;
+            padding: 0.8rem 1rem;
+            border-radius: 20px;
+            border-left: 4px solid #d4a373;
+            margin: 1rem 0;
+            font-style: normal;
+            font-weight: 500;
+        }
+
+        .quote {
+            font-style: italic;
+            border-left: 3px solid #c28a48;
+            padding-left: 1.2rem;
+            margin: 1.2rem 0;
+            color: #5c4b34;
+            font-weight: 400;
+        }
+
+        /* interactive comparison section */
+        .comparison {
+            background: #e9dfce;
+            border-radius: 2rem;
+            padding: 2rem;
+            margin: 2rem 0 3rem;
+        }
+
+        .comparison h3 {
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            margin-bottom: 1.8rem;
+            color: #3e2a1b;
+        }
+
+        .comparison-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+        }
+
+        .comp-card {
+            flex: 1;
+            min-width: 240px;
+            background: white;
+            border-radius: 28px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+        }
+
+        .comp-card i {
+            font-size: 2.4rem;
+            color: #b87c4a;
+            margin-bottom: 0.75rem;
+        }
+
+        .comp-card h4 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .comp-card p {
+            font-size: 0.95rem;
+        }
+
+        /* timeline interactive */
+        .timeline-section {
+            background: #fff8ef;
+            border-radius: 2rem;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+        }
+
+        .timeline-section h3 {
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .timeline-strip {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .timeline-event {
+            background: white;
+            border-radius: 2rem;
+            flex: 1;
+            padding: 1rem;
+            text-align: center;
+            min-width: 130px;
+            border-top: 5px solid #b87c4a;
+            transition: 0.1s linear;
+            cursor: pointer;
+        }
+
+        .timeline-event.active {
+            background: #f5e7d3;
+            border-top: 5px solid #9b5e2c;
+            transform: scale(1.02);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+        }
+
+        .timeline-year {
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: #6b3e1f;
+        }
+
+        .timeline-title {
+            font-weight: 600;
+            margin: 0.5rem 0;
+        }
+
+        .timeline-desc {
+            font-size: 0.85rem;
+            color: #4a3b2a;
+            display: none;
+            margin-top: 0.5rem;
+        }
+
+        .timeline-event.active .timeline-desc {
+            display: block;
+        }
+
+        /* footer */
+        .footer {
+            margin-top: 3rem;
+            text-align: center;
+            font-size: 0.85rem;
+            border-top: 1px solid #dccfba;
+            padding-top: 2rem;
+            color: #7a684e;
+        }
+
+        @media (max-width: 850px) {
+            .eras-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+            .container {
+                padding: 1rem 1.5rem 2rem;
+            }
+            .timeline-strip {
+                flex-direction: column;
+            }
+        }
+
+        button, .timeline-event {
+            cursor: pointer;
+        }
+
+        .learn-more {
+            background: #d9c8b2;
+            border-radius: 60px;
+            padding: 0.5rem 1rem;
+            font-weight: 500;
+            display: inline-block;
+            margin-top: 1rem;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <h1>🇹🇿 Tanganyika</h1>
+        <p class="sub">A journey through the land of vibrant cultures, ancient kingdoms, and colonial transformations — before &amp; during European rule.</p>
+        <div class="timeline-badge" style="margin-top: 1rem;"><i class="fas fa-landmark"></i> Modern day Tanzania mainland</div>
+    </div>
+
+    <div class="intro-card">
+        <p><i class="fas fa-map-marker-alt" style="color:#b87c4a; margin-right: 8px;"></i> <strong>Tanganyika</strong> — the mainland territory of present-day Tanzania — was home to diverse societies, thriving trade networks, and powerful chiefdoms long before the arrival of European colonizers. From the 15th century onward, coastal city-states interacted with the interior, while the 19th century brought explorers, missionaries, and finally German (and later British) colonial rule. This learning page explores the contrast between pre-colonial resilience and the disruptions of colonialism.</p>
+        <p>📚 <strong>Learning goals:</strong> Understand indigenous political and economic systems, the impact of the slave trade, German colonial policies (including the Maji Maji Rebellion), and the transition to British mandate after WWI.</p>
+    </div>
+
+    <!-- Two main eras: Before / During Colonialism -->
+    <div class="eras-grid">
+        <!-- BEFORE COLONIALISM card -->
+        <div class="era-card">
+            <div class="era-header">
+                <h2><i class="fas fa-tree"></i> Before Colonialism</h2>
+            </div>
+            <div class="era-content">
+                <h3><i class="fas fa-users"></i> Indigenous Societies &amp; Kingdoms</h3>
+                <p>Long before colonial borders, Tanganyika was home to over 120 ethnic groups including the <strong>Nyamwezi, Sukuma, Chagga, Hehe, and Zaramo</strong>. They formed decentralized councils, chiefdoms, and even centralized kingdoms like the <strong>Nyamwezi chiefdoms</strong> and the <strong>Unyanyembe</strong> state. The Chagga on Mount Kilimanjaro developed sophisticated irrigation systems and clan-based governance.</p>
+                
+                <h3><i class="fas fa-exchange-alt"></i> Indian Ocean Trade</h3>
+                <p>From the 1st millennium CE, coastal cities like <strong>Kilwa, Bagamoyo, and Pangani</strong> were part of a vast Swahili trade network linking Africa, Arabia, India. Gold, ivory, and mangrove poles were exchanged for cloth, beads, and porcelain. By the 18th century, the interior trade routes dominated by Nyamwezi caravans brought goods to the coast.</p>
+                <div class="highlight"><i class="fas fa-gem"></i> The pre-colonial economy was vibrant: ironworking, agriculture (sorghum, millet, bananas), livestock, and long-distance trade created prosperous communities.</div>
+
+                <h3><i class="fas fa-gavel"></i> Governance &amp; Social Structure</h3>
+                <p>Most societies operated under <strong>clan-based lineages</strong> with councils of elders (<em>wazee</em>) and ritual leaders. The Hehe, under Chief Mkwawa, built a powerful chiefdom that later fiercely resisted German invasion. The <strong>coastal Swahili city-states</strong> were governed by Sultans and wealthy merchants, blending Islamic and African traditions.</p>
+                <div class="quote">"Before the scramble, Tanganyika’s peoples had their own legal systems, art, architecture (stone towns), and dynamic economies — not a 'dark continent' but a mosaic of innovation." — historian I. N. Kimambo</div>
+            </div>
+        </div>
+
+        <!-- DURING COLONIALISM card -->
+        <div class="era-card">
+            <div class="era-header">
+                <h2><i class="fas fa-crown"></i> During Colonialism</h2>
+            </div>
+            <div class="era-content">
+                <h3><i class="fas fa-flag-checkered"></i> German East Africa (1885–1919)</h3>
+                <p>Following the Berlin Conference (1884–85), <strong>Carl Peters</strong> secured treaties and Germany established control over Tanganyika. The German Colonial Company exploited resources, introduced cash crops (sisal, coffee, cotton), and forced labor. Resistance was brutal: the <strong>Abushiri revolt (1888-89)</strong> and the <strong>Hehe resistance under Chief Mkwawa (1891–1898)</strong> were crushed only after years of war.</p>
+                <div class="highlight"><i class="fas fa-fire"></i> The Maji Maji Rebellion (1905–1907) — one of the largest uprisings in East Africa — was a response to forced cotton cultivation and oppression. At least 75,000 Africans died from fighting, famine, and scorched-earth tactics.</div>
+                
+                <h3><i class="fas fa-chalkboard-teacher"></i> Economic &amp; Social Transformation</h3>
+                <p>The Germans built infrastructure (Usambara railway, roads) but primarily to exploit resources. Africans were displaced from fertile lands, subjected to <strong>hut tax, forced labor</strong>, and European plantations. Traditional authorities were undermined, creating long-term structural changes. Mission schools and new religious movements emerged alongside resistance.</p>
+                
+                <h3><i class="fas fa-globe-africa"></i> British Mandate (1919–1961)</h3>
+                <p>After WWI, Tanganyika became a British League of Nations mandate (later UN trust territory). The British administrated through indirect rule, collaborating with some local chiefs, but continued export-oriented agriculture. However, they invested more in education and healthcare compared to Germans. Nationalist movements grew — the <strong>Tanganyika African National Union (TANU)</strong> led by <strong>Julius Nyerere</strong> pushed for independence, achieved in 1961.</p>
+                <div class="quote">Colonialism disrupted indigenous economies, caused demographic losses, and sowed seeds of ethnic polarization – yet also created modern infrastructure and political unity that eventually fostered independence.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Visual comparison: quick facts side-by-side -->
+    <div class="comparison">
+        <h3><i class="fas fa-balance-scale"></i> Pre‑colonial vs Colonial society – at a glance</h3>
+        <div class="comparison-grid">
+            <div class="comp-card">
+                <i class="fas fa-hand-holding-heart"></i>
+                <h4>Economy</h4>
+                <p><strong>Before:</strong> Self-sufficient agriculture, cattle, regional &amp; Indian Ocean trade (ivory, gold, copper).<br>
+                <strong>During:</strong> Cash-crop monoculture (sisal, coffee, cotton), forced labor, taxation, and land alienation.</p>
+            </div>
+            <div class="comp-card">
+                <i class="fas fa-landmark"></i>
+                <h4>Governance</h4>
+                <p><strong>Before:</strong> Kinship councils, chieftaincies, Swahili sultanates. Rule by consensus and ritual authority.<br>
+                <strong>During:</strong> Imposed colonial bureaucracy, German direct control, British indirect rule — erosion of traditional institutions.</p>
+            </div>
+            <div class="comp-card">
+                <i class="fas fa-fist-raised"></i>
+                <h4>Resistance</h4>
+                <p><strong>Before:</strong> Inter-chiefdoms conflicts but no foreign occupation.<br>
+                <strong>During:</strong> Maji Maji, Hehe wars, Wahehe, and later peaceful nationalist movements (TANU).</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Timeline (key events, student engagement) -->
+    <div class="timeline-section">
+        <h3><i class="far fa-calendar-alt"></i> Interactive Timeline: Turning Points</h3>
+        <p style="text-align: center; margin-bottom: 1rem;">Click on any event to reveal details — see how colonialism unfolded over time.</p>
+        <div class="timeline-strip" id="timelineContainer">
+            <!-- event items generated via JS but static data, we can define inside and use JS for interactivity -->
+        <div class="timeline-event active" data-index="0" tabindex="0" role="button" aria-label="View timeline event details">
+                <div class="timeline-year">1500–1700</div>
+                <div class="timeline-title">Swahili City-States Peak</div>
+                <div class="timeline-desc">Kilwa, Zanzibar, and Bagamoyo dominate Indian Ocean trade; gold &amp; ivory from interior reach global markets. Pre-colonial prosperity.</div>
+            </div><div class="timeline-event" data-index="1" tabindex="0" role="button" aria-label="View timeline event details">
+                <div class="timeline-year">1800s</div>
+                <div class="timeline-title">Rise of Interior Kingdoms</div>
+                <div class="timeline-desc">Nyamwezi caravans control long-distance trade; Chief Mirambo builds a powerful state. Omani Arabs increase slave &amp; ivory trade impact.</div>
+            </div><div class="timeline-event" data-index="2" tabindex="0" role="button" aria-label="View timeline event details">
+                <div class="timeline-year">1884–1885</div>
+                <div class="timeline-title">Berlin Conference</div>
+                <div class="timeline-desc">European powers partition Africa. Tanganyika designated as German sphere of influence, beginning formal colonialism.</div>
+            </div><div class="timeline-event" data-index="3" tabindex="0" role="button" aria-label="View timeline event details">
+                <div class="timeline-year">1891–1898</div>
+                <div class="timeline-title">Hehe Resistance</div>
+                <div class="timeline-desc">Chief Mkwawa leads fierce guerrilla war against Germans; his skull was taken to Germany, later repatriated. Symbol of anti-colonial defiance.</div>
+            </div><div class="timeline-event" data-index="4" tabindex="0" role="button" aria-label="View timeline event details">
+                <div class="timeline-year">1905–1907</div>
+                <div class="timeline-title">Maji Maji Rebellion</div>
+                <div class="timeline-desc">Massive uprising from southern Tanganyika against forced cotton cultivation. German forces retaliated with famine warfare; over 75,000 dead.</div>
+            </div><div class="timeline-event" data-index="5" tabindex="0" role="button" aria-label="View timeline event details">
+                <div class="timeline-year">1919</div>
+                <div class="timeline-title">British Mandate</div>
+                <div class="timeline-desc">After WWI, League of Nations gives control to Britain. Introduces indirect rule, expands infrastructure, but deepens colonial exploitation.</div>
+            </div><div class="timeline-event" data-index="6" tabindex="0" role="button" aria-label="View timeline event details">
+                <div class="timeline-year">1954–1961</div>
+                <div class="timeline-title">TANU &amp; Independence</div>
+                <div class="timeline-desc">Julius Nyerere forms Tanganyika African National Union, leading to peaceful independence on December 9, 1961 — ending colonial rule.</div>
+            </div></div>
+        <p class="learn-more" style="text-align: center; background: none;"><i class="fas fa-info-circle"></i> The timeline highlights the shift from pre-colonial autonomy to colonial subjugation &amp; resistance.</p>
+    </div>
+
+    <!-- additional learning resources / fun facts -->
+    <div style="background: #fff4e8; border-radius: 2rem; padding: 1.5rem; margin-top: 1rem;">
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; justify-content: space-between;">
+            <div><i class="fas fa-archive" style="font-size: 2rem; color:#b87c4a;"></i></div>
+            <div style="flex:1"><strong>📖 Did you know?</strong> The word "Tanganyika" is derived from the Swahili words "tanga" (sail) and "nyika" (wilderness/plain) — possibly meaning "sail into the wilderness". Lake Tanganyika is one of the oldest and deepest lakes in the world, a vital resource for pre-colonial fishing communities.</div>
+            <div><i class="fas fa-graduation-cap" style="font-size: 2rem; color:#b87c4a;"></i></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p><i class="fas fa-book-open"></i> Educational resource — Explore the history of Tanganyika before and during colonialism. Based on historical scholarship (Kimambo, Iliffe, and primary sources).  |  #LearnAfricanHistory</p>
+    </div>
+</div>
+
+<script>
+    // Interactive timeline data (before, during, and pivotal events)
+    const timelineEvents = [
+        { year: "1500–1700", title: "Swahili City-States Peak", desc: "Kilwa, Zanzibar, and Bagamoyo dominate Indian Ocean trade; gold & ivory from interior reach global markets. Pre-colonial prosperity." },
+        { year: "1800s", title: "Rise of Interior Kingdoms", desc: "Nyamwezi caravans control long-distance trade; Chief Mirambo builds a powerful state. Omani Arabs increase slave & ivory trade impact." },
+        { year: "1884–1885", title: "Berlin Conference", desc: "European powers partition Africa. Tanganyika designated as German sphere of influence, beginning formal colonialism." },
+        { year: "1891–1898", title: "Hehe Resistance", desc: "Chief Mkwawa leads fierce guerrilla war against Germans; his skull was taken to Germany, later repatriated. Symbol of anti-colonial defiance." },
+        { year: "1905–1907", title: "Maji Maji Rebellion", desc: "Massive uprising from southern Tanganyika against forced cotton cultivation. German forces retaliated with famine warfare; over 75,000 dead." },
+        { year: "1919", title: "British Mandate", desc: "After WWI, League of Nations gives control to Britain. Introduces indirect rule, expands infrastructure, but deepens colonial exploitation." },
+        { year: "1954–1961", title: "TANU & Independence", desc: "Julius Nyerere forms Tanganyika African National Union, leading to peaceful independence on December 9, 1961 — ending colonial rule." }
+    ];
+
+    const timelineContainer = document.getElementById('timelineContainer');
+    if (timelineContainer) {
+        timelineEvents.forEach((event, idx) => {
+            const eventDiv = document.createElement('div');
+            eventDiv.className = 'timeline-event';
+            if (idx === 0) eventDiv.classList.add('active'); // first active by default
+            eventDiv.setAttribute('data-index', idx);
+            eventDiv.innerHTML = `
+                <div class="timeline-year">${event.year}</div>
+                <div class="timeline-title">${event.title}</div>
+                <div class="timeline-desc">${event.desc}</div>
+            `;
+            eventDiv.addEventListener('click', () => {
+                // remove active from all
+                document.querySelectorAll('.timeline-event').forEach(el => {
+                    el.classList.remove('active');
+                });
+                eventDiv.classList.add('active');
+            });
+            timelineContainer.appendChild(eventDiv);
+        });
+    }
+
+    // small hover effect / additional accessibility for active state description
+    // additionally apply default first active description visible already.
+    // optional extra: preload smooth scroll for any anchor
+    document.querySelectorAll('.timeline-event').forEach(el => {
+        el.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                el.click();
+            }
+        });
+        el.setAttribute('tabindex', '0');
+        el.setAttribute('role', 'button');
+        el.setAttribute('aria-label', 'View timeline event details');
+    });
+</script>
+
+</body></html>
